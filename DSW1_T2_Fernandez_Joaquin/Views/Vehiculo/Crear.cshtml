@@ -1,0 +1,57 @@
+﻿@model DSW1_T2_Fernandez_Joaquin.Models.Vehiculo
+
+<h2>Registrar Vehículo</h2>
+
+<form asp-action="Crear" method="post">
+
+  
+
+    <div class="form-group">
+        <label>Placa</label>
+        <input asp-for="Placa" class="form-control" required />
+        <span asp-validation-for="Placa" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Marca</label>
+        <input asp-for="Marca" class="form-control" required />
+        <span asp-validation-for="Marca" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Modelo</label>
+        <input asp-for="Modelo" class="form-control" required />
+        <span asp-validation-for="Modelo" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Año</label>
+        <input asp-for="Anio" type="number" class="form-control" required />
+        <span asp-validation-for="Anio" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Precio</label>
+        <input asp-for="Precio" type="number" step="0.01" class="form-control" required />
+        <span asp-validation-for="Precio" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Estado</label>
+        <select asp-for="Estado" class="form-control" required>
+            <option value="">Seleccione</option>
+            <option value="Disponible">Disponible</option>
+            <option value="Reservado">Reservado</option>
+            <option value="Mantenimiento">Mantenimiento</option>
+        </select>
+        <span asp-validation-for="Estado" class="text-danger"></span>
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Regresar</a>
+
+</form>
+
+
